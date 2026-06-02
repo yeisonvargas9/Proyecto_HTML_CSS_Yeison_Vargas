@@ -21,7 +21,7 @@
 El proyecto se organiza en una sola hoja de estilos unificada y modularizada internamente para un mantenimiento eficiente:
 
 ```text
-patitas-felices/
+Proyecto_HTML_CSS_Yeison_Vargas
 │
 ├── css/
 │   └── estilos.css          # Archivo CSS único y optimizado (Secciones: Inicio, Catálogo, Contacto, Galería)
@@ -29,11 +29,14 @@ patitas-felices/
 ├── img/
 │   ├── mascotas.jpg         # Imagen principal del Banner de bienvenida
 │   └── ...                  # Fotografías de los animales y actividades del refugio
+│___pages/
+    ├── adopt us.html        # Catálogo de Adopción (Filtros estéticos y tarjetas de mascotas)
+    ├── gallery.html         # Galería de Labores (Misión y Visión, Tarjetas de fotos de actividades)
+    ├── about.html           # Página de Contacto (Información institucional y Formulario de validación)
 │
-├── index.html               # Página de Inicio (Banner, Carrusel, Misión y Visión)
-├── adoptar.html             # Catálogo de Adopción (Filtros estéticos y tarjetas de mascotas)
-├── galeria.html             # Galería de Labores (Tarjetas de fotos de actividades)
-├── contacto.html            # Página de Contacto (Información institucional y Formulario de validación)
+│
+├── index.html               # Página de Inicio (Banner, Carrusel)
+│
 └── README.md                # Documentación del proyecto (Este archivo)
 
 
